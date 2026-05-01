@@ -43,63 +43,67 @@
 
 ---
 
-## Sprint 2
-
-
 ### Goals
 
-- [x] DNS enrichment — FR7
-- [x] Data tracking — FR8
-- [x] Risk scoring — FR15
-- [x] Hashing — FR16
-- [x] File outputs — FR17
-- [x] Reports — NR8
-- [x] Encrypted logs — NR9
-- [x] Performance improvements — NR3, NR4
+- [x] Complete advanced network analysis features
+- [x] Implement authentication and access control
+- [x] Improve reporting and usability
+- [x] Finalize performance and reliability requirements
+- [x] Complete testing and bug fixing
+
+---
 
 ### Feature Status
 
-| Feature | Issue | PR | Status |
-|---|---|---|---|
-| FR7. DNS Enrichment | #1 | — | Done |
-| FR8. Data Tracking | #2 | — | Done |
-| FR15. Risk Scoring | #6 | — | Done |
-| FR16. SHA-256 Hash | #12 | — | Done |
-| FR17. File Output | #13 | — | Done |
-| NR8. HTML/Markdown Reports | #14 | — | Done |
-| NR9. Encrypted Log Storage | #17 | — | Done |
+| Feature | Issue | Status |
+|--------|------|--------|
+| FR1. Malware Port Recognition | #18 | Done |
+| FR2. Process Correlation | #19 | Done |
+| FR3. Benign Socket Detection | #20 | Done |
+| FR4. Active Connections | #22 | Done |
+| FR7. DNS Enrichment | #1 | Done |
+| FR8. Data Transfer Tracking | #2 | Done |
+| FR9. Plain-English Summary | #3 | Done |
+| FR11. Attack Vector Recognition | #9 | Done |
+| FR15. Risk Scoring | #6 | Done |
+| FR16. SHA-256 Hash | #12 | Done |
+| FR17. File Output | #13 | Done |
+| FR18. Filtering/Search | #11 | Done |
+| FR20. Process Termination | #16 | Done |
+| FR21. Authentication & RBAC | #25 | Done |
+| FR22. Configurable Risk Scoring | #26 | Done |
+| NR1. Readable Reports | #24 | Done |
+| NR2. Performance | #4 | Done |
+| NR3. Reliability | #7 | Done |
+| NR4. Low Performance Impact | #8 | Done |
+| NR8. HTML/Markdown Reports | #14 | Done |
+| NR9. Encrypted Logs | #17 | Done |
+
+---
 
 ### Feature Details
 
-#### FR7. DNS Enrichment
-- [x] Added DNS lookup for remote IP addresses
-- [x] Improved readability of connection information
+#### Security & Access Control
+- [x] Implemented user authentication (FR21)
+- [x] Added role-based access control
 
-#### FR8. Per-Process Data Transfer Tracking
-- [x] Tracked network activity by process
-- [x] Helped users understand which processes were using network resources
+#### Risk Analysis
+- [x] Configurable risk scoring (FR22)
+- [x] Attack vector recognition (FR11)
 
-#### FR15. Connection Risk Scoring
-- [x] Added risk scoring for connections
-- [x] Helped identify suspicious network activity
+#### Data Processing
+- [x] Per-process data tracking (FR8)
+- [x] Filtering and search (FR18)
 
-#### FR16. SHA-256 Hash Output
-- [x] Generated SHA-256 hashes for process files
-- [x] Improved file identification and security analysis
+#### Reporting
+- [x] Plain-English summaries (FR9)
+- [x] HTML/Markdown reports (NR8)
+- [x] Readable outputs for nontechnical users (NR1)
 
-#### FR17. Exact File Output of Processes
-- [x] Displayed exact process file paths
-- [x] Improved clarity for users reviewing process data
-
-#### NR8. HTML/Markdown Reports
-- [x] Generated reports in readable HTML/Markdown format
-- [x] Improved report usability
-
-#### NR9. Encrypted Log Storage
-- [x] Added encrypted log storage
-- [x] Improved security of stored logs
-
----
+#### System Improvements
+- [x] Performance optimization (NR2, NR4)
+- [x] Continuous reliability (NR3)
+- [x] Encrypted log storage (NR9)
 
 ## Testing & Bugs
 
