@@ -4,7 +4,6 @@
 
 ## Sprint 1
 
-**Sprint end-date:** March 31, 2026
 
 ### Goals
 
@@ -46,7 +45,6 @@
 
 ## Sprint 2
 
-**Sprint end-date:** April 30, 2026
 
 ### Goals
 
